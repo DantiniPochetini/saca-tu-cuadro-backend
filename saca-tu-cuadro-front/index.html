@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Saca tu cuadro: la plataforma de retos y ranking de fútbol 6. Arma tu equipo, reta rivales y escala hasta DIAMANTE."
+    />
+    <meta name="theme-color" content="#04140f" />
+    <title>Saca tu Cuadro · Retos y ranking de fútbol 6</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("stc_theme") || "dark";
+          var root = document.documentElement;
+          root.classList.toggle("dark", theme === "dark");
+          root.style.colorScheme = theme;
+        } catch (error) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
